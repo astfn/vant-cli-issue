@@ -1,0 +1,6 @@
+packages:
+  - 'internal/*'
+  - 'packages/*'
+  - 'vant-kit-engineering'
+  - 'vitepress-docs'
+  - 'vuepress-docs'
